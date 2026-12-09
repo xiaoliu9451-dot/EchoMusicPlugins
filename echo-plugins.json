@@ -13,6 +13,13 @@
       "tags": ["appearance", "acrylic", "glass", "ui"]
     },
     {
+      "id": "clear-glass-theme",
+      "path": "",
+      "repo": "https://github.com/zhonglixun/echomusic-clear-glass-theme",
+      "homepage": "https://github.com/zhonglixun/echomusic-clear-glass-theme",
+      "tags": ["appearance", "theme", "薄荷绿", "晴空蓝", "深浅色适配", "glass"]
+    },
+    {
       "id": "example-plugin",
       "path": "example-plugin",
       "homepage": "https://github.com/hoowhoami/EchoMusicPlugins/tree/main/example-plugin",
@@ -576,6 +583,55 @@
         "menu-bar",
         "now-playing"
       ]
+    },
+    {
+      "id": "concept-version-style",
+      "name": "概念版风格",
+      "description": "修复了酷狗概念版没有pc端的bug（）",
+      "author": "尹东安",
+      "path": "",
+      "repo": "https://github.com/yda0412/concept-version-style",
+      "homepage": "https://github.com/yda0412/concept-version-style",
+      "tags": [
+        "appearance",
+        "theme",
+        "player",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "threaded-comments",
+      "name": "评论区树状显示",
+      "description": "把歌曲评论的楼层回复按回复关系缩进成树，带连线引导与分支折叠，新回复按加载先后排列。",
+      "author": "susulqx",
+      "path": "",
+      "repo": "https://github.com/susulqx/EchoMusic-Threaded-comments",
+      "homepage": "https://github.com/susulqx/EchoMusic-Threaded-comments",
+      "tags": [
+        "comment",
+        "appearance",
+        "ui"
+      ]
+    },
+    {
+      "id": "ximalaya-fm",
+      "name": "喜马拉雅FM",
+      "description": "接入喜马拉雅FM海量网络电台直播源",
+      "author": "xiaotian2333",
+      "path": "",
+      "repo": "https://github.com/EchoMusic-org/ximalaya-fm",
+      "homepage": "https://github.com/EchoMusic-org/ximalaya-fm",
+      "tags": [
+        "radio",
+        "fm"
+      ]
+    },
+    {
+      "id": "video-wallpaper",
+      "path": "",
+      "repo": "https://github.com/Wy12aa/EchoMusic-video-wallpaper",
+      "homepage": "https://github.com/Wy12aa/EchoMusic-video-wallpaper",
+      "tags": ["appearance", "theme", "dynamic", "wallpaper", "video"]
     }
   ]
 }
